@@ -144,11 +144,13 @@ The full invitation is at https://docs.algovoi.co.uk/canonicalisation-substrate#
 Part of the AlgoVoi **security** category — [browse the security category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Asecurity).
 
 - [`algovoi-agent-trust-bench`](https://github.com/chopmob-cloud/algovoi-agent-trust-bench): the open adversarial x402 security test suite
-- [`atb-zkp-service`](https://github.com/chopmob-cloud/atb-zkp-service): the Bulletproofs range-proof service for ATB Pass certificates
+- `atb-zkp-service`: the Bulletproofs range-proof service for ATB Pass certificates
 - [`algovoi-agent-guard`](https://github.com/chopmob-cloud/algovoi-agent-guard): human-signed spend mandates with offline-verifiable receipts
 - [`algovoi-advisories`](https://github.com/chopmob-cloud/algovoi-advisories): Public security advisories for AlgoVoi software and services
 - [`algovoi-agent-guard-ts`](https://github.com/chopmob-cloud/algovoi-agent-guard-ts): The budget your agent can't raise - human-signed spend mandates with offline-verifiable receipts
 - [`algovoi-consensus-blocklist`](https://github.com/chopmob-cloud/algovoi-consensus-blocklist): 4-of-N on-chain consensus wallet blocklist for Algorand and VOI (algopy ARC-4)
 - [`algovoi-fabric`](https://github.com/chopmob-cloud/algovoi-fabric): Security composition core for agentic commerce
 - [`algovoi-keyhygiene-conformance`](https://github.com/chopmob-cloud/algovoi-keyhygiene-conformance): Signed, cross-language conformance battery for RSA/EC public-key hygiene and primality soundness…
+
+_Private repos, not publicly linkable: `atb-zkp-service`._
 <!-- related:end -->
